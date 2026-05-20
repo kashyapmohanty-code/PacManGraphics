@@ -1,0 +1,10 @@
+# Ignore the external SFML binary library folders
+SFML/
+
+# Ignore compiled executables and system files
+*.exe
+*.dll
+*.res
+
+# Ignore hidden VS Code settings
+.vscode/
